@@ -14,15 +14,16 @@ function App() {
       }}
     >
       <div
-        style={{
-          width: "100%",
-          maxWidth: "600px",
-          background: "rgba(255, 255, 255, 0.92)",
-          borderRadius: "10px",
-          padding: "24px",
-          boxShadow: "0 4px 16px rgba(0, 0, 0, 0.25)",
-        }}
-      >
+      className="fondo-arbol"
+      style={{
+        width: "100%",
+        maxWidth: "600px",
+        background: "rgba(255, 255, 255, 0.92)",
+        borderRadius: "10px",
+        padding: "24px",
+        boxShadow: "0 4px 16px rgba(0, 0, 0, 0.25)",
+      }}
+    >
         <h1 id="titulo" style={{ textAlign: "center", marginTop: 0 }}>
           Agenda de Contactos (0 contactos)
         </h1>

@@ -7,7 +7,6 @@ function Buscador() {
       id="buscador"
       placeholder="Buscar por nombre..."
       onChange={buscarContactos}
-      style={{ width: "100%", padding: "10px", marginBottom: "20px", boxSizing: "border-box" }}
     />
   );
 }
